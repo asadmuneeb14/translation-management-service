@@ -1,0 +1,12 @@
+; Copy to php.local.ini and adjust extension_dir if needed (Windows without admin rights).
+; Usage: php -c php.local.ini artisan ...
+;        php -c php.local.ini -S 127.0.0.1:8000 -t public
+
+extension_dir = "C:\Program Files\php-8.4.3-nts-Win32-vs17-x64\ext"
+extension=fileinfo
+extension=pdo_sqlite
+extension=sqlite3
+extension=pdo_mysql
+extension=mbstring
+extension=openssl
+extension=curl

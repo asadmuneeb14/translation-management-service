@@ -1,0 +1,4 @@
+Statements: 99.69% (324/325)
+Methods: 97.87% (46/47)
+Generated: 2026-07-25T14:34:07+05:00
+Tooling: PHPUnit + pcov
